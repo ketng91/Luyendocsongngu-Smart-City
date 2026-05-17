@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Smart City
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Modern urban planning is undergoing a seismic shift as the “Smart City” concept transitions from futuristic theory to lived reality.</div>
+  <div class="vi">(Quy hoạch đô thị hiện đại đang trải qua một sự thay đổi mang tính bước ngoặt khi khái niệm “Thành phố thông minh” chuyển từ lý thuyết tương lai thành thực tế đời sống.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Integrating the Internet of Things (IoT) and artificial intelligence (AI), these metropolises leverage data-driven insights to optimize everything from traffic flow to waste management.</div>
+  <div class="vi">(Bằng cách tích hợp Internet vạn vật (IoT) và trí tuệ nhân tạo (AI), các đô thị này tận dụng dữ liệu để tối ưu hóa mọi thứ, từ lưu lượng giao thông đến quản lý rác thải.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Proponents argue that the primary merit lies in environmental preservation.</div>
+  <div class="vi">(Những người ủng hộ cho rằng lợi ích lớn nhất nằm ở việc bảo vệ môi trường.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">For instance, intelligent lighting systems that dim when streets are empty can reduce municipal energy consumption by up to 40%.</div>
+  <div class="vi">(Ví dụ, các hệ thống chiếu sáng thông minh có thể tự giảm độ sáng khi đường phố vắng người, từ đó giúp giảm tới 40% lượng năng lượng tiêu thụ của thành phố.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Furthermore, real-time monitoring of water pipelines allows for the immediate detection of leaks, preventing the loss of billions of gallons of treated water.</div>
+  <div class="vi">(Hơn nữa, việc giám sát đường ống nước theo thời gian thực cho phép phát hiện rò rỉ ngay lập tức, ngăn chặn thất thoát hàng tỷ gallon nước đã qua xử lý.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">However, the rapid digital transformation of urban spaces is not without its detractors.</div>
+  <div class="vi">(Tuy nhiên, quá trình chuyển đổi số nhanh chóng của không gian đô thị không phải không có những ý kiến phản đối.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Skeptics point toward the “digital divide,” a phenomenon where marginalized communities lack the hardware or literacy to benefit from these advancements.</div>
+  <div class="vi">(Những người hoài nghi chỉ ra “khoảng cách số”, hiện tượng mà các cộng đồng yếu thế thiếu thiết bị hoặc kỹ năng cần thiết để hưởng lợi từ những tiến bộ này.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">There are also profound concerns regarding data privacy.</div>
+  <div class="vi">(Ngoài ra còn có những lo ngại sâu sắc liên quan đến quyền riêng tư dữ liệu.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In a fully integrated smart city, a citizen’s every movement, from their morning commute to their grocery preferences, is recorded and analyzed.</div>
+  <div class="vi">(Trong một thành phố thông minh được tích hợp hoàn toàn, mọi hoạt động của công dân, từ hành trình đi làm buổi sáng đến sở thích mua sắm thực phẩm, đều bị ghi lại và phân tích.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This constant surveillance raises ethical questions about who owns this data and how it might be exploited by private corporations or overzealous governments.</div>
+  <div class="vi">(Sự giám sát liên tục này đặt ra những câu hỏi đạo đức về việc ai sở hữu dữ liệu đó và dữ liệu có thể bị khai thác như thế nào bởi các tập đoàn tư nhân hoặc những chính phủ kiểm soát quá mức.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Despite these hurdles, the momentum toward smart urbanization seems irrevocable.</div>
+  <div class="vi">(Bất chấp những trở ngại này, xu hướng đô thị hóa thông minh dường như không thể đảo ngược.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Many European capitals are already pioneering “Circular Smart Cities,” where technology is used specifically to ensure that resources are recycled and reused indefinitely.</div>
+  <div class="vi">(Nhiều thủ đô châu Âu hiện đang tiên phong xây dựng “Thành phố thông minh tuần hoàn”, nơi công nghệ được sử dụng nhằm đảm bảo tài nguyên được tái chế và tái sử dụng liên tục.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The success of these projects suggests that the smart city is not merely a collection of gadgets, but a necessary evolution in how humanity inhabits the planet.</div>
+  <div class="vi">(Sự thành công của những dự án này cho thấy thành phố thông minh không chỉ đơn thuần là tập hợp các thiết bị công nghệ, mà còn là bước tiến cần thiết trong cách con người sinh sống trên hành tinh.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Furthermore, these urban centers prioritize environmental preservation alongside digital efficiency.</div>
+  <div class="vi">(Hơn nữa, các trung tâm đô thị này ưu tiên bảo vệ môi trường song song với hiệu quả số hóa.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">If managed with transparent governance and inclusive policies, they could represent our best hope for a sustainable future in an increasingly crowded world.</div>
+  <div class="vi">(Nếu được quản lý bằng cơ chế minh bạch và các chính sách toàn diện, chúng có thể trở thành hy vọng lớn nhất của chúng ta cho một tương lai bền vững trong thế giới ngày càng đông đúc.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Ultimately, this transformation will redefine urban living by fostering a resilient ecosystem where both people and nature can thrive together harmoniously.</div>
+  <div class="vi">(Cuối cùng, sự chuyển đổi này sẽ định hình lại cuộc sống đô thị bằng cách xây dựng một hệ sinh thái bền vững, nơi con người và thiên nhiên có thể cùng phát triển hài hòa.)</div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
